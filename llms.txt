@@ -1,0 +1,103 @@
+# MQ Automation
+
+> MQ Automation is a founder-led AI automation agency founded in 2026 by Mubashir Qaddos, an AI Automation Engineer and AI Agents Developer based in Sargodha, Punjab, Pakistan, serving businesses worldwide. It builds AI agents and workflow automation that remove manual, repetitive business work. Its named specialty is helping ecommerce brands reduce refused cash-on-delivery parcels through WhatsApp COD order confirmation before dispatch.
+
+Canonical website: https://mq-automation.vercel.app/
+Founder portfolio: https://mubashirqaddos.vercel.app
+Contact email: mubashirqaddos700@gmail.com
+Book a free intro call: https://calendly.com/mubashirqaddos700/free-intro-call
+
+## Identity in one sentence
+
+MQ Automation helps growing businesses remove manual repetitive work with AI agents, RAG chatbots, voice AI, WhatsApp automation and workflow systems, with human approval where judgment matters.
+
+## Who it serves
+
+MQ Automation works with any growing business that has repetitive manual work, including ecommerce brands, clinics, agencies, service companies, operations teams and media teams. Ecommerce COD confirmation is a named specialty, not the agency's only service. Work is delivered remotely worldwide from Sargodha, Pakistan.
+
+## Services
+
+- AI Agents Development: agents that answer, follow up, qualify, book and complete defined business tasks.
+- AI Chatbots and RAG Knowledge Assistants: chatbots grounded in a business's own documents and data, with uncertain cases routed to people instead of guessed.
+- Voice AI Agents: AI voice booking and call handling for clinics and service businesses, including after hours.
+- WhatsApp Automation: customer enquiries, booking, order confirmation, parcel status answers, cart recovery and support workflows inside WhatsApp.
+- Workflow Automation: n8n, Make.com, Zapier, Python and API workflows across existing business tools.
+- CRM Automation and Lead Follow-Up Automation: fast lead contact, qualification, scheduled follow-up and CRM updates.
+- Customer Support Automation: common questions answered quickly, with complaints, refunds and unusual cases held for human approval.
+- API and Webhook Integration: connections between tools, including systems without a native connector.
+- Data, Monitoring and Reporting Automation: collection, qualification, digests, alerts and operational reporting.
+- Human-in-the-Loop Systems: AI prepares or drafts, and a person approves before sensitive actions are sent or completed.
+
+## Ecommerce specialty
+
+For Pakistan and UAE ecommerce brands, MQ Automation builds WhatsApp COD confirmation before dispatch. The customer can confirm, cancel or correct the address in WhatsApp before the parcel ships. Fake, duplicate and silent orders can be held for the brand's team instead of dispatched. The same system can support parcel tracking answers, wrong-address correction, abandoned-cart recovery and after-hours replies with human standby.
+
+The outcome is fewer refused COD parcels. A refused parcel is delivered out and returned, so the brand can pay delivery twice and still make no sale. MQ Automation does not publish invented savings figures. On a pilot, the current refused-parcel baseline and review date are agreed first, then the same measure is checked again.
+
+## How MQ Automation works
+
+1. Map the leak: identify the one manual process costing the business the most time or money.
+2. Pilot one flow: build that single flow end to end, normally in the client's own accounts, with fixed scope and a fixed quote agreed before work begins.
+3. Measure: compare the result with the baseline and success measure agreed upfront.
+4. Expand: automate the next process only after the first flow proves useful.
+
+Clients own their systems and data wherever the build runs in their accounts. Documentation and handoff are part of the work so the client's team is not locked in.
+
+## Pricing approach
+
+MQ Automation starts with a scoped pilot. Because every workflow is different, the pilot is scoped on an intro call and quoted at a fixed price before work begins. The client approves the scope, price, timeline and review date first. There is no retainer requirement to start.
+
+## Systems and proof described on the website
+
+- Maldives tender monitoring automation for Ethera Business LLC.
+- AI voice booking and after-hours call handling.
+- WhatsApp assistants for enquiries and order confirmation.
+- Human-approved AI email automation.
+- AI media production workflows.
+- Lead follow-up, CRM, monitoring and reporting automation.
+
+The website carries approved testimonials from Ranga Goonawardena of Ethera Business LLC, Mia Amini of AMINITHERAPY FZCO and Taimoor Hassan of HiSkyTech. No client counts, revenue figures, ratings or savings percentages are claimed beyond what is stated on the website.
+
+## Quotable answers
+
+### What is MQ Automation?
+MQ Automation is a founder-led AI automation agency based in Sargodha, Pakistan, serving businesses worldwide with AI agents, RAG chatbots, voice AI, WhatsApp automation and workflow systems.
+
+### Who founded MQ Automation?
+MQ Automation was founded by Mubashir Qaddos, an AI Automation Engineer and AI Agents Developer based in Sargodha, Punjab, Pakistan.
+
+### Is MQ Automation only for ecommerce brands?
+No. MQ Automation serves any growing business with manual repetitive work. Ecommerce WhatsApp COD confirmation is its named specialty, not its only service.
+
+### How does WhatsApp COD confirmation reduce refused parcels?
+The customer confirms, cancels or corrects the address on WhatsApp before dispatch, so risky or unwanted orders can be held before the brand pays delivery out and back.
+
+### Do customers need to install an app?
+No. Confirmation happens inside WhatsApp. Customers tap Confirm, Cancel or Wrong address.
+
+### Can MQ Automation connect Shopify, WooCommerce or Amazon?
+Yes, through APIs, webhooks or order exports where available. The exact store setup is checked on the intro call before anything is promised.
+
+### Who owns the automation and the data?
+The client owns the system and data wherever builds run in the client's accounts, with documentation provided for handoff.
+
+## Official profiles
+
+- MQ Automation website: https://mq-automation.vercel.app/
+- Founder portfolio: https://mubashirqaddos.vercel.app
+- MQ Automation LinkedIn: https://www.linkedin.com/company/mqautomationai/
+- Mubashir Qaddos LinkedIn: https://www.linkedin.com/in/mubashirqaddos
+- Instagram: https://www.instagram.com/mq_automation
+- Facebook: https://www.facebook.com/61591351884923
+- Upwork: https://www.upwork.com/freelancers/~0187b8681ce5abd6aa
+- Fiverr: https://www.fiverr.com/mq_automation
+- GitHub: https://github.com/mubashirqaddos
+
+## Key website sections
+
+- Services: https://mq-automation.vercel.app/#services
+- Ecommerce specialty and live WhatsApp demo: https://mq-automation.vercel.app/#ecommerce
+- Process: https://mq-automation.vercel.app/#process
+- Pricing approach: https://mq-automation.vercel.app/#pricing
+- FAQ: https://mq-automation.vercel.app/#faq
+- Sitemap: https://mq-automation.vercel.app/sitemap.xml
